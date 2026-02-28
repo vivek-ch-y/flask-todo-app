@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask ToDo App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>My ToDo App</h1>
+
+    <form action="/" method="POST">
+        <input type="text" name="content" placeholder="Enter task" required>
+        <input type="submit" value="Add">
+    </form>
+
+    <hr>
+
+    {% for task in tasks %}
+        <div class="task">
+            <div>
+                {% if task.completed %}
+                    <strike>{{ task.content }}</strike>
+                {% else %}
+                    {{ task.content }}
+                {% endif %}
+            </div>
+
+            <div>
+                <a href="/complete/{{ task.id }}">Done</a>
+                <a href="/update/{{ task.id }}">Edit</a>
+                <a href="/delete/{{ task.id }}">Delete</a>
+            </div>
+        </div>
+    {% endfor %}
+
+</div>
+
+</body>
+</html>

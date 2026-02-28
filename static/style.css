@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.container {
+    background: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 8px;
+    background: #f9f9f9;
+    border-radius: 5px;
+}
+
+.task a {
+    margin-left: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.task a:hover {
+    text-decoration: underline;
+}
+
+strike {
+    color: gray;
+}
